@@ -1,7 +1,6 @@
 Welcome to the User-Account-App wiki!
 
-DESIGN URL : https://xd.adobe.com/view/30637120-4419-4f4a-a89c-
-c16e62d163c6-6530/?fullscreen
+DESIGN URL : `https://xd.adobe.com/view/30637120-4419-4f4a-a89c-c16e62d163c6-6530/?fullscreen`
 
 NOTE:- Open the above link to see the task.
        The image url link is not working so feel free to use any dummy images.
@@ -20,8 +19,9 @@ Stack:-
 Reactjs Hooks, Tailwind css(mandatory)
 
 --------------------------------------------------------------------------
+```
 
-`{
+{
     "users": [
         {
             "id": 1,
@@ -264,4 +264,6 @@ Reactjs Hooks, Tailwind css(mandatory)
             }
         }
     ]
-}`
+}
+
+```
